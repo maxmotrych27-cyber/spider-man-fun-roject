@@ -1,0 +1,29 @@
+body{
+  font-family: sans-serif;
+  background-image: linear-gradient(#0000e6,#ffffff,#cc2900) ;
+  margin: 0;
+  background-color: black;
+  box-shadow: 2px, 14px,0px,15px, #000000;
+}
+ h1{
+     color: #cc0000 ;
+      
+ }
+p{
+    color: red;
+    background:linear-gradient(0deg )
+}
+.menu{
+    list-style: none;
+    margin: 0;
+    background-color:#3892e0 ;
+    padding: 15px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-around;
+}
+h4{
+    font-weight: bold;
+    text-align: center;
+    color:#3892e0;
+}
